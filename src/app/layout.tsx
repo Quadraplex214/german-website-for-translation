@@ -10,7 +10,6 @@ import ThemeColorController from "@/components/theme-controller-provider";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -57,8 +56,8 @@ export default function RootLayout({
           </ThemeProvider>
         </LanguageProvider>
         <Script
-          src="https://storage.googleapis.com/website-translation-script/translator.staging.js"
-          data-api-key="wt_dcbd7296ce80488d_vM6cQlDhgqHOx9S4g_kuPA"
+          src="https://storage.googleapis.com/website-translation-script/translator.dev.js"
+          data-api-key="wt_b56b71e9b5844c1a_EWJs09ExZIL8TRLyS68o1g"
           data-disable-auto-browser-translation="false"
         />
       </body>
